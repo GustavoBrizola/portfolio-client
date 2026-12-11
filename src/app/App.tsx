@@ -1,6 +1,6 @@
 import { BrowserRouter, useRoutes } from 'react-router-dom';
 import { Suspense } from 'react';
-import appRoutes from './config/Route';
+import appRoutes from './config/route/Route';
 import '@/app/App.css';
 
 function AppRoutes() {
@@ -10,9 +10,9 @@ function AppRoutes() {
 function App() {
   return (
     <BrowserRouter>
-      <Suspense>
-        <AppRoutes/>
-      </Suspense>
+        <Suspense>
+          <AppRoutes/>
+        </Suspense>
     </BrowserRouter>
   );
 }

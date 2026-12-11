@@ -1,5 +1,5 @@
 import HorizontalLine from "@/components/common/horizontal-line";
-import PresentationCard from "@/components/layout/business-card";
+import BusinessCard from "@/components/layout/business-card";
 import data from '@/shared/data/EducationHistory.json'
 
 import collegelogo from '@/assets/icons/services/favicon-fadergs.svg'
@@ -15,12 +15,12 @@ const AcademicBlock = () => {
             <HorizontalLine/>
             <section style={{display:'flex', justifyContent:'center', flexWrap:'wrap'}}>
             {Object.entries(data.academic).map(([name, values]) => (
-                <PresentationCard key={name}>
+                <BusinessCard key={name}>
                     <img src={values.name === 'University Center FADERGS' ? collegelogo : values.name === 'Google Skills' ? googlelogo : oraclelogo}/>
                     <h3>{values.gratification}</h3>
                     <span>{values.name}</span>
                     <h5>{values.year}</h5>
-                </PresentationCard>
+                </BusinessCard>
             ))}
             </section>
         </article>

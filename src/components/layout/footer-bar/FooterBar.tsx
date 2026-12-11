@@ -11,7 +11,7 @@ const FooterBar = () => {
     return (
         <footer className={styles.footer}>
             <span>©{currentYear} {siteConfig.author}</span>
-            <span>v2.0-1</span>
+            <span>v2.0</span>
         </footer>
     )
 }

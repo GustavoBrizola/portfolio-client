@@ -1,9 +1,9 @@
 import Button from '@/components/common/button'
 import data from '@/shared/data/ProfileBlock.json'
-import avatar from '/images/photos/avatar_placeholder.png'
 import HorizontalLine from '@/components/common/horizontal-line'
 import GithubContributionGraph from '@/features/github-contribution-graph'
 
+import avatar from '/images/photos/avatar_placeholder.png'
 import githubico from '@/assets/icons/services/github_white.svg'
 import whatsappico from '@/assets/icons/services/whatsapp_white.svg'
 import mailico from '@/assets/icons/services/gmail_white.svg'
@@ -17,7 +17,7 @@ const ProfileBlock = () => {
             <HorizontalLine/>
             <header>
                 {/* API Call for image */}
-                <img src={avatar} alt={`${data.profile.name}`}/>
+                <img src={`https://github.com/GustavoBrizola.png`} alt={`${avatar}`} style={{border: '5px solid var(--color_objects)'}}/>
                 <div>
                     <div style={{marginBottom:'20px'}}>
                         <h1>{`${data.profile.name}`}</h1>
@@ -39,7 +39,7 @@ const ProfileBlock = () => {
                     ))}
                 </div>
             </header>
-            <GithubContributionGraph githubUser={`${import.meta.env.VITE_GITHUB_USERNAME}`}/>
+            <GithubContributionGraph githubUser={`GustavoBrizola`}/>
             
         </article>
     )

@@ -1,5 +1,5 @@
 import type { RouteObject } from 'react-router-dom';
-import Routes from '@/app/config/Route';
+import Routes from '@/app/config/route/Route';
 
 /**
  * 

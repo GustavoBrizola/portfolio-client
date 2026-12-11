@@ -2,22 +2,25 @@
     background: var(--color_objects);
     /* border: var(--border) solid var(--color_borders); */
     user-select: none;
-    border-radius: 5%;
-    padding: 10px 5px;
+    padding: 10px;
     display: grid;
     grid-template-rows: auto auto 1fr auto;
-    width: 180px;
     min-height: fit-content;
     max-height: 500px;
     margin: 10px;
 
+    transition: 200ms;
+    border-radius: 5px;
+    width: 180px;
+
     img {
-        width: 120px; 
+        background: var(--color_objects);
+        border-radius: 15px;
+        width: 120px;
         min-height: 150px;
-        padding: -20px;
-        display: block;
-        margin: 0 auto;
-        border-radius: 30%;
+        margin: 10px auto;
+        box-sizing: content-box;
+        padding-inline: 25px;
     }
     
     h5 {
@@ -41,4 +44,24 @@
         overflow-wrap: break-word;
         word-wrap: break-word;
     }
+}
+
+/* Variants */
+.clickable {
+    cursor: pointer;
+    transition: background-color 200ms;
+    position: relative;
+    isolation: isolate;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 10px;
+        z-index: -1;
+        border-radius: 5px;
+        background: var(--color_objects);
+    }
+}
+.clickable:hover {
+    background-color: var(--color_borders);
 }

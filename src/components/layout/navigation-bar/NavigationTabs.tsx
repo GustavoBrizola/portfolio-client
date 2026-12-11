@@ -1,4 +1,4 @@
-import routeConfig from "@/app/config/RouteConfig";
+import routeConfig from "@/app/config/route/RouteConfig";
 
 // import HomeIcon from '@/assets/icons/ui/home_white.svg';
 import ProjectsIcon from '@/assets/icons/ui/projects_white.svg';

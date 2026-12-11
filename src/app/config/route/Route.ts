@@ -7,11 +7,10 @@ import routeConfig from './RouteConfig';
 const appRoutes: RouteObject[] = [
   {
     // Root - do not mesh
-    // Turnstile
     id: 'root',
     index: true,
     path: '/',
-    element: createElement(Navigate, { to: '/profile', replace: true }),
+    element: createElement(Navigate, { to: '/home', replace: true }),
   },
   {
     id: routeConfig.home.id,
@@ -28,7 +27,6 @@ const appRoutes: RouteObject[] = [
   {
     id: routeConfig.resume.id,
     path: routeConfig.resume.path,
-    // element: createElement(Resume),
     element: createElement(lazy(() => import('@/pages/resume'))),
     children: [{}],
   },

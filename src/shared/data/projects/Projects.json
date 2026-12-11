@@ -1,0 +1,8 @@
+{
+    "projects": {
+        "database-connector": {
+            "name":"Database Connector",
+            "path":"./database-connector"
+        }
+    }
+}
