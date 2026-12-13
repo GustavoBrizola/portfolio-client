@@ -1,12 +1,10 @@
+import routeConfig from './RouteConfig';
 import type { RouteObject } from 'react-router-dom';
 import { Navigate } from 'react-router-dom';
 import { createElement, lazy } from 'react';
 
-import routeConfig from './RouteConfig';
-
 const appRoutes: RouteObject[] = [
   {
-    // Root - do not mesh
     id: 'root',
     index: true,
     path: '/',

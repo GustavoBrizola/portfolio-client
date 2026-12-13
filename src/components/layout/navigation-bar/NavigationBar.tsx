@@ -11,10 +11,10 @@ const NavigationBar = () => {
   return (
       <div className={styles.section}>
         {Object.entries(navgitationTabs).map(([key, value]) => (
-          <a 
-          id={value.id} 
+          <a
+          id={value.id}
           className={`nav-link ${value.path === location.pathname ? styles.active : ''}`}
-          key={key} 
+          key={key}
           onClick={() => { if (value.path && value.path !== location.pathname) { routeNavigate(value.path); }}}
           >
             {value.icon && <img src={value.icon} alt={value.label}/>}

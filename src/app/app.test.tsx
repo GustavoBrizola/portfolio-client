@@ -3,6 +3,7 @@ import { render, screen } from '@testing-library/react';
 import { MemoryRouter, useLocation, useRoutes } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
 import appRoutes from './config/route/Route';
+// import { DocumentTitle } from './App';
 
 vi.mock('@/pages/home', () => ({ default: () => <main>Home page</main> }));
 vi.mock('@/pages/profile', () => ({ default: () => <main>profile page</main> }));
@@ -23,6 +24,7 @@ function renderRoute(path: string) {
   return render(
     <MemoryRouter initialEntries={[path]}>
       <TestRoutes />
+      {/*<DocumentTitle />*/}
       <LocationDisplay />
     </MemoryRouter>,
   );
@@ -47,5 +49,16 @@ describe('application routing', () => {
 
     expect(screen.getByText('Home page')).toBeInTheDocument();
     expect(screen.getByLabelText('current pathname')).toHaveTextContent('/home');
+  });
+
+  it.each([
+    ['/home', 'Gustavo Brizola - Home'],
+    ['/profile', 'Gustavo Brizola - Profile'],
+    ['/resume', 'Gustavo Brizola - Resume'],
+    ['/projects', 'Gustavo Brizola - Projects'],
+  ])('sets the document title for %s', (path, title) => {
+    renderRoute(path);
+
+    expect(document.title).toBe(title);
   });
 });

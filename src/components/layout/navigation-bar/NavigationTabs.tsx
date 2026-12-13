@@ -13,9 +13,9 @@ interface NavigationTabsInterface {
 }
 
 type NavigationTabsName = [
-    // 'home', 
-    'projects', 
-    'resume', 
+    // 'home',
+    'projects',
+    'resume',
     'profile',
 ];
 type NavigationTabs = Record<NavigationTabsName[number], NavigationTabsInterface>;

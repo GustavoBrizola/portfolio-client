@@ -1,20 +1,20 @@
 import type { RouteObject } from 'react-router-dom';
-import Routes from '@/app/config/route/Route';
+import appRoutes from '@/app/config/route/Route';
 
 /**
- * 
- * @param routePath 
+ *
+ * @param routePath
  * @param routes
- * @returns 
+ * @returns
  */
-function getRouteData(routePath: string, routes: RouteObject[] = Routes): RouteObject | undefined {
+function getRouteData(routePath: string, routes: RouteObject[] = appRoutes): RouteObject | undefined {
+
   for (const route of routes) {
     if (route.path === routePath) {
       return route;
     }
   }
 
-  // if path not found
   return undefined;
 }
 

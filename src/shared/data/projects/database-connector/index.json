@@ -1,0 +1,8 @@
+{
+    "project": {
+        "name": "Database Connector",
+        "tags": ["Java 23", "mySQL", "JNA", "MySQL Connector", "Junit"],
+        "year": 2025,
+        "description": "./Description.md"
+    }
+}

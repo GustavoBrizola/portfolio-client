@@ -9,7 +9,7 @@ import whatsappico from '@/assets/icons/services/whatsapp_white.svg'
 import mailico from '@/assets/icons/services/gmail_white.svg'
 import { Header3 } from '@/components/common/text-styles'
 
-// Refactor as soon as possible, as server-side is build 
+// Refactor as soon as possible, as server-side is build
 const ProfileBlock = () => {
     return (
         <article>
@@ -23,7 +23,7 @@ const ProfileBlock = () => {
                         <h1>{`${data.profile.name}`}</h1>
                         <h4>{`${data.profile.Tags}`}</h4>
                     </div>
-                    
+
                     {/* Refactor */}
                     {/* API Call for contacts */}
                     {Object.entries(data.profile.contacts).map(([name, value]) => (
@@ -39,8 +39,8 @@ const ProfileBlock = () => {
                     ))}
                 </div>
             </header>
-            <GithubContributionGraph githubUser={`GustavoBrizola`}/>
-            
+            <GithubContributionGraph githubUser={data.profile.contacts.github} graphYear={2026}/>
+
         </article>
     )
 }

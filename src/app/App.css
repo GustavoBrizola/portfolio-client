@@ -1,5 +1,4 @@
 :root {
-
     --border: 3px;
 
     --color_background: #272433;
@@ -10,8 +9,8 @@
 
     --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     --font_color_white: #FFFFFF;
-    --font_color_grey: #BFBFBF; 
-    
+    --font_color_grey: #BFBFBF;
+
     @media (max-width: 1080px) {
         scrollbar-width: none;
     }
@@ -21,7 +20,7 @@ body {
     visibility: visible;
     background-color: var(--color_background);
     color: var(--font_color_white);
-    font-family: var(--font);   
+    font-family: var(--font);
     -webkit-user-select: none;
     user-select: none;
     overflow-y: scroll;

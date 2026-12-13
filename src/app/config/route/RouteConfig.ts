@@ -1,6 +1,5 @@
 // Here lies all routes that can exist
-// Route.ts then enables to access
-// The reason why has file separation is organization purposes
+// Route.ts then enables its access
 const routeConfig = {
     home:       { id: 'home',       path: '/home' },
     projects:   { id: 'projects',   path: '/projects' },
