@@ -8,7 +8,7 @@ const appRoutes: RouteObject[] = [
     id: 'root',
     index: true,
     path: '/',
-    element: createElement(Navigate, { to: '/home', replace: true }),
+    element: createElement(Navigate, { to: routeConfig.profile.path, replace: true }),
   },
   {
     id: routeConfig.home.id,

@@ -26,7 +26,16 @@ function App() {
     }
 
     const WebsiteFavicon = () => {
-        return <link rel="icon" type="image/svg+xml" href="/images/photos/avatar_placeholder.png" />
+        const favicon = 'https://github.com/GustavoBrizola.png?v=4';
+
+        return (
+            <>
+            <link rel="icon" href={favicon} sizes="48x48" />
+            <link rel="icon" type="image/png" sizes="32x32" href={favicon} />
+            <link rel="icon" type="image/svg+xml" href={favicon} />
+            <link rel="apple-touch-icon" sizes="180x180" href={favicon} />
+            </>
+        )
     }
 
   return (
